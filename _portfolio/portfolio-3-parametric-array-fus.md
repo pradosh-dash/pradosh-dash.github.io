@@ -27,7 +27,7 @@ Transcranial focused ultrasound (tFUS) therapy holds enormous promise for non-in
 
 ## Related Patent
 
-> Arvanitis, C. and Dash, P. P., Georgia Tech Research Corp, 2026. *Heterogeneous Angular Spectrum Parametric Array (HASPA) Framework for Ultrasound Brain Therapy.* USPTO 63/929,300.
+> Arvanitis, C. and Dash, P. P., Georgia Tech Research Corp, 2026. *Heterogeneous Angular Spectrum Parametric Array (HASPA) Framework for Ultrasound Brain Therapy Monitoring.* U.S. Patent Application 19/914,282.
 
 ### Citation
 

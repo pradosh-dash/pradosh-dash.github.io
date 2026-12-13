@@ -36,9 +36,9 @@
 
 - type: patent
   year: 2026
-  title: "Heterogeneous Angular Spectrum Parametric Array (HASPA) Framework for Ultrasound Brain Therapy"
+  title: "Heterogeneous Angular Spectrum Parametric Array (HASPA) Framework for Ultrasound Brain Therapy Monitoring"
   authors: "Arvanitis, C. D. & <strong>Dash, P. P.</strong>"
-  venue: "U.S. Provisional Patent Application 63/929,300, Georgia Tech, 2026"
+  venue: "U.S. Patent Application 19/914,282, Georgia Tech, 2026"
   themes: [tfus]
 
 - type: journal
