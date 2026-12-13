@@ -1,5 +1,5 @@
 # Single source for the Publications and Research pages.
-# type: patent | journal | conference | abstract | thesis
+# type: patent | journal | software | conference | abstract | thesis
 # themes: tfus (transcranial ultrasound) | wearable | nvh | neuro
 
 - type: patent
@@ -112,6 +112,18 @@
   links:
     - label: "DOI"
       url: "https://doi.org/10.1109/TUFFC.2021.3125670"
+  themes: [tfus]
+
+- type: software
+  year: 2026
+  title: "pstd-elastic: GPU elastic wave simulation with the k-Wave pseudospectral scheme"
+  authors: "<strong>Dash, P. P.</strong>"
+  venue: "Zenodo, version 0.1.0. doi:10.5281/zenodo.25148637"
+  links:
+    - label: "DOI"
+      url: "https://doi.org/10.5281/zenodo.25148637"
+    - label: "GitHub"
+      url: "https://github.com/pradosh-dash/pstd-elastic"
   themes: [tfus]
 
 - type: conference
