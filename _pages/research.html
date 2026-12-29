@@ -163,15 +163,15 @@ html[data-theme="dark"] .rs-proj img { filter: brightness(0.9); }
     <div class="rs-chips"><span class="rs-chip">Acoustic holography</span><span class="rs-chip">Aberration correction</span><span class="rs-chip">Nonlinear acoustics</span><span class="rs-chip">Passive acoustic mapping</span><span class="rs-chip">Verasonics</span></div>
     <div class="rs-projects">
       <figure class="rs-proj">
-        <img src="{{ '/images/research/proj_lens.webp' | relative_url }}" alt="3D illustration: a transducer with a 3D-printed lens focuses ultrasound through a cutaway skull to a bright point in the brain" loading="lazy" width="1200" height="900">
+        <img src="{{ '/images/research/proj_lens.webp?v=2' | relative_url }}" alt="Schematic: a transducer with a 3D-printed lens focuses ultrasound through a cutaway skull to a point in the brain" loading="lazy" width="1200" height="900">
         <figcaption><strong>Printed lenses that focus through the skull</strong><span class="rs-proj-text">Turning a single ultrasound transducer into a device that projects a sharp, shaped focus inside the head, correcting for the skull along the way.</span><a class="rs-proj-link" href="https://arxiv.org/abs/2611.04251" target="_blank" rel="noopener">Preprint on arXiv &rarr;</a></figcaption>
       </figure>
       <figure class="rs-proj">
-        <img src="{{ '/images/research/proj_align.webp' | relative_url }}" alt="3D illustration: a transducer and lens aligned with a translucent skull, a dashed outline of the misaligned position, and a low-frequency signal reaching a receiver on the far side" loading="lazy" width="1200" height="900">
+        <img src="{{ '/images/research/proj_align.webp?v=2' | relative_url }}" alt="Schematic: a transducer and lens aligned with a translucent head, a faint outline of the misaligned position, and a low-frequency signal reaching a receiver on the far side" loading="lazy" width="1200" height="900">
         <figcaption><strong>Aligning skull-specific lenses without imaging</strong><span class="rs-proj-text">A noninvasive check that a patient-specific lens sits correctly on the head, so the focus lands where it was planned.</span><a class="rs-proj-link" href="https://arxiv.org/abs/2611.15730" target="_blank" rel="noopener">Preprint on arXiv &rarr;</a></figcaption>
       </figure>
       <figure class="rs-proj">
-        <img src="{{ '/images/research/proj_ventricle.webp' | relative_url }}" alt="3D illustration: ultrasound crossing a translucent skull between two probes, with the ventricles in blue and an enlarged outline in orange" loading="lazy" width="1200" height="900">
+        <img src="{{ '/images/research/proj_ventricle.webp?v=2' | relative_url }}" alt="Schematic: ultrasound crossing a translucent head between two probes, with the ventricles in blue and an enlarged outline in orange" loading="lazy" width="1200" height="900">
         <figcaption><strong>Tracking ventricle size through the skull</strong><span class="rs-proj-text">A portable ultrasound readout of brain ventricle size, aimed at following hydrocephalus without repeated scans or invasive monitoring.</span></figcaption>
       </figure>
     </div>
@@ -197,8 +197,16 @@ html[data-theme="dark"] .rs-proj img { filter: brightness(0.9); }
     <div class="rs-chips"><span class="rs-chip">Modal analysis</span><span class="rs-chip">Transfer path analysis</span><span class="rs-chip">Laser vibrometry</span><span class="rs-chip">Active noise control</span><span class="rs-chip">Psychoacoustics</span></div>
     <div class="rs-projects">
       <figure class="rs-proj">
-        <img src="{{ '/images/research/proj_tire.webp' | relative_url }}" alt="3D illustration: a tire cut open to show a sensor on its inner liner, with glowing lines around it showing how the tire vibrates" loading="lazy" width="1200" height="900">
+        <img src="{{ '/images/research/proj_tire.webp?v=2' | relative_url }}" alt="Schematic: a tire cut open to show a sensor on its inner liner, with a teal outline showing how the tire vibrates" loading="lazy" width="1200" height="900">
         <figcaption><strong>How a rolling tire vibrates, measured from inside</strong><span class="rs-proj-text">Capturing the vibration of a rolling tire with a sensor that rides inside it, with no optical access to the tread.</span></figcaption>
+      </figure>
+      <figure class="rs-proj">
+        <img src="{{ '/images/research/proj_anc.webp?v=2' | relative_url }}" alt="Schematic: a loudspeaker on a clear duct sends out sound that cancels the noise coming from a fan" loading="lazy" width="1200" height="900">
+        <figcaption><strong>Cancelling noise with sound</strong><span class="rs-proj-text">A loudspeaker plays the opposite of the incoming noise, so the two cancel before the sound leaves the duct.</span></figcaption>
+      </figure>
+      <figure class="rs-proj">
+        <img src="{{ '/images/research/proj_machine.webp?v=2' | relative_url }}" alt="Schematic: a motor casing colored by how strongly its surface vibrates, with sound waves leaving the top" loading="lazy" width="1200" height="900">
+        <figcaption><strong>Finding where machine noise starts</strong><span class="rs-proj-text">Mapping how a machine's surface vibrates to see which parts radiate sound, then designing the noise out.</span></figcaption>
       </figure>
     </div>
     {% include research-works.html theme="nvh" limit=6 %}
@@ -211,6 +219,16 @@ html[data-theme="dark"] .rs-proj img { filter: brightness(0.9); }
     <h2>Ultrasound Neuromodulation</h2>
     <p>How ultrasound changes neural activity. I use high-frame-rate (ultrafast) acquisition to capture transient neural responses and develop tools to control neuronal circuits non-invasively.</p>
     <div class="rs-chips"><span class="rs-chip">Ultrafast acquisition</span><span class="rs-chip">Neural circuits</span><span class="rs-chip">Microbubbles</span><span class="rs-chip">Verasonics</span></div>
+    <div class="rs-projects">
+      <figure class="rs-proj">
+        <img src="{{ '/images/research/proj_neuro.webp?v=2' | relative_url }}" alt="Schematic: focused ultrasound reaching one highlighted nerve cell among others, with signals traveling along its axon" loading="lazy" width="1200" height="900">
+        <figcaption><strong>Activating neurons with ultrasound</strong><span class="rs-proj-text">Using focused ultrasound to change the activity of nerve cells without surgery.</span></figcaption>
+      </figure>
+      <figure class="rs-proj">
+        <img src="{{ '/images/research/proj_bubble.webp?v=2' | relative_url }}" alt="Schematic: a probe sending a wide low-frequency wave and a narrow high-frequency beam onto microbubbles among red cells in a blood vessel" loading="lazy" width="1200" height="900">
+        <figcaption><strong>Imaging microbubbles with two frequencies</strong><span class="rs-proj-text">A low-frequency wave makes tiny bubbles in the blood respond, and a high-frequency beam picks them out.</span><a class="rs-proj-link" href="https://doi.org/10.1109/IUS52206.2021.9593427" target="_blank" rel="noopener">IEEE paper &rarr;</a></figcaption>
+      </figure>
+    </div>
     {% include research-works.html theme="neuro" limit=6 %}
   </div>
 </section>
