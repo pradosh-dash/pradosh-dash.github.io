@@ -13,7 +13,7 @@ title                    : ""
 title_separator          : "-"
 name                     : &name "Pradosh P. Dash"
 description              : &description "Pradosh P. Dash - PhD, Georgia Tech | Soft Wearables, Acoustic Sensing, Ultrasound Neuromodulation"
-url                      : "https://pradosh-dash.github.io"
+url                      : "https://pradoshdash.com"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
 
