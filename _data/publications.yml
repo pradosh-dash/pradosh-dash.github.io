@@ -67,14 +67,6 @@
 
 - type: journal
   year: 2026
-  title: "Transcranial Sensing of Changes in the Brain's Ventricles with a Parametric Acoustic Array"
-  authors: "<strong>Dash, P. P.</strong> & Arvanitis, C. D."
-  venue: "Journal article"
-  status: "In Preparation"
-  themes: [tfus]
-
-- type: journal
-  year: 2026
   title: "Subwavelength Registration of Skull-Compensating Acoustic Holograms via Nonlinear Parametric Array Feedback"
   authors: "<strong>Dash, P. P.</strong> & Arvanitis, C. D."
   venue: "arXiv preprint arXiv:2611.15730 [physics.med-ph]"
